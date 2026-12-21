@@ -10,3 +10,6 @@ GH_REPO = "exora-qms/exora-checkpoint-trigger-poc"
 GH_BRANCH = "main"
 TSA_URL = "https://freetsa.org/tsr"
 MAX_PER_RUN = "1"
+
+[observability]
+enabled = true
