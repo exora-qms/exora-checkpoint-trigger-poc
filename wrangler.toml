@@ -1,0 +1,12 @@
+name = "exora-checkpoint-trigger"
+main = "worker/checkpoint-trigger.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+GH_REPO = "exora-qms/exora-checkpoint-trigger-poc"
+GH_BRANCH = "main"
+TSA_URL = "https://freetsa.org/tsr"
+MAX_PER_RUN = "1"
