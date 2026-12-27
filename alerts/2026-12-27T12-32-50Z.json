@@ -1,0 +1,1 @@
+{"kind":"trigger-failure","trigger_started_at":"2026-12-27T12:32:50Z","failed_at":"2026-12-27T12:32:50Z","error":"deliberate selftest failure requested by ?selftest=fail - no checkpoint was written","note":"written by the trigger itself; if this record is missing the failure was the repository API"}
