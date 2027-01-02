@@ -1,0 +1,1 @@
+{"kind":"trigger-failure","trigger_started_at":"2027-01-02T06:30:59Z","failed_at":"2027-01-02T06:31:03Z","error":"github PATCH /repos/exora-qms/exora-checkpoint-trigger-poc/git/refs/heads/main -> 500: ","note":"written by the trigger itself; if this record is missing the failure was the repository API"}
